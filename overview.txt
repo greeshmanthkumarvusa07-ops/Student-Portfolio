@@ -1,0 +1,10 @@
+Greeshmanth Kumar Vusa — Portfolio files
+
+Files in this folder:
+- index.html: Open this file in a web browser to view the complete portfolio.
+- style.css: The page styles, saved separately.
+- body.html: The page body markup, saved separately for reference or editing.
+- assets/greeshmanth-photo.jpg: The portrait used by the page.
+- screenshots/portfolio.png: Screenshot of the rendered page.
+
+The complete page (index.html) links to style.css and uses the portrait in assets.
